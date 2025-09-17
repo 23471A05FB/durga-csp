@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useState } from "react";
@@ -19,7 +20,8 @@ import {
   Gavel,
   BarChart3,
   BrainCircuit,
-  Home
+  Home,
+  Contact,
 } from "@/components/icons";
 import { Separator } from "@/components/ui/separator";
 import Dashboard from "@/components/dashboard/Dashboard";
@@ -29,6 +31,7 @@ import RecommendationTool from "@/components/dashboard/RecommendationTool";
 import InteractiveCharts from "@/components/dashboard/InteractiveCharts";
 import SafetyGuidelines from "@/components/dashboard/SafetyGuidelines";
 import RegulationOverview from "@/components/dashboard/RegulationOverview";
+import Contacts from "@/components/dashboard/Contacts";
 
 type View =
   | "dashboard"
@@ -37,7 +40,8 @@ type View =
   | "recommendation"
   | "charts"
   | "safety"
-  | "regulations";
+  | "regulations"
+  | "contacts";
 
 const viewComponents: Record<View, React.ComponentType> = {
   dashboard: Dashboard,
@@ -47,6 +51,7 @@ const viewComponents: Record<View, React.ComponentType> = {
   charts: InteractiveCharts,
   safety: SafetyGuidelines,
   regulations: RegulationOverview,
+  contacts: Contacts,
 };
 
 const viewHeaders: Record<View, string> = {
@@ -56,7 +61,8 @@ const viewHeaders: Record<View, string> = {
     recommendation: "AI-Powered Recommendations",
     charts: "Interactive Charts",
     safety: "Safety Guidelines",
-    regulations: "Regulation Overview"
+    regulations: "Regulation Overview",
+    contacts: "Contact Us"
 }
 
 export default function AppLayout() {
@@ -133,6 +139,12 @@ export default function AppLayout() {
               view="regulations"
               icon={<Gavel />}
               label="Regulations"
+            />
+             <Separator className="my-2" />
+            <NavItem
+              view="contacts"
+              icon={<Contact />}
+              label="Contacts"
             />
           </SidebarMenu>
         </SidebarContent>

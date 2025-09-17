@@ -15,5 +15,6 @@ export {
   Menu,
   Home,
   Sun,
-  Moon
+  Moon,
+  Contact,
 } from "lucide-react";
