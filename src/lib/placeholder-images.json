@@ -1,3 +1,53 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "fertilizer-1",
+      "description": "A bag of nitrogen-rich fertilizer.",
+      "imageUrl": "https://picsum.photos/seed/f1/600/400",
+      "imageHint": "fertilizer bag"
+    },
+    {
+      "id": "fertilizer-2",
+      "description": "Pellets of phosphorus fertilizer.",
+      "imageUrl": "https://picsum.photos/seed/f2/600/400",
+      "imageHint": "fertilizer pellets"
+    },
+    {
+      "id": "fertilizer-3",
+      "description": "Liquid potassium fertilizer in a bottle.",
+      "imageUrl": "https://picsum.photos/seed/f3/600/400",
+      "imageHint": "liquid fertilizer"
+    },
+    {
+      "id": "fertilizer-4",
+      "description": "Organic compost fertilizer.",
+      "imageUrl": "https://picsum.photos/seed/f4/600/400",
+      "imageHint": "organic compost"
+    },
+    {
+      "id": "pesticide-1",
+      "description": "A spray bottle of insecticide.",
+      "imageUrl": "https://picsum.photos/seed/p1/600/400",
+      "imageHint": "pesticide spray"
+    },
+    {
+      "id": "pesticide-2",
+      "description": "A container of herbicide.",
+      "imageUrl": "https://picsum.photos/seed/p2/600/400",
+      "imageHint": "herbicide container"
+    },
+    {
+      "id": "pesticide-3",
+      "description": "Fungicide powder.",
+      "imageUrl": "https://picsum.photos/seed/p3/600/400",
+      "imageHint": "fungicide powder"
+    },
+    {
+      "id": "pesticide-4",
+      "description": "Natural pesticide mixture.",
+      "imageUrl": "https://picsum.photos/seed/p4/600/400",
+      "imageHint": "natural pesticide"
+    }
+  ]
 }
