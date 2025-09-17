@@ -31,7 +31,7 @@ export function LoginForm() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     // TODO: Handle login logic
-    window.location.href = "/dashboard";
+    window.location.href = "/";
   }
 
   return (

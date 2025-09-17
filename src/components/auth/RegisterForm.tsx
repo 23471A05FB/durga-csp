@@ -38,7 +38,7 @@ export function RegisterForm() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     // TODO: Handle registration logic
-    window.location.href = "/dashboard";
+    window.location.href = "/";
   }
 
   return (
