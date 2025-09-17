@@ -1,3 +1,4 @@
+
 export const fertilizers = [
   {
     id: "npk-10-10-10",
@@ -33,6 +34,24 @@ export const fertilizers = [
     usage: "Improves overall plant health, disease resistance, and fruit quality. Low in chloride.",
     impact: "Low salinity compared to other potassium sources. Less risk of soil damage.",
     image: "fertilizer-3",
+    type: "synthetic",
+  },
+  {
+    id: "compost",
+    name: "Compost",
+    composition: "Varies; rich in organic matter and micronutrients.",
+    usage: "Soil amendment to improve structure, water retention, and microbial activity. Mix into soil before planting.",
+    impact: "Excellent for the environment. Recycles organic waste and reduces the need for synthetic fertilizers.",
+    image: "fertilizer-4",
+    type: "organic",
+  },
+   {
+    id: "ammonium-sulfate",
+    name: "Ammonium Sulfate (21-0-0)",
+    composition: "Nitrogen (21%), Sulfur (24%)",
+    usage: "Good for high-pH soils and for crops with high sulfur needs like canola and alfalfa.",
+    impact: "Can lower soil pH over time. Risk of nitrate leaching if not managed properly.",
+    image: "fertilizer-2",
     type: "synthetic",
   },
 ];
@@ -74,6 +93,24 @@ export const pesticides = [
     image: "pesticide-1",
     type: "insecticide",
   },
+  {
+    id: "spinosad",
+    name: "Spinosad",
+    properties: "Natural insecticide derived from a soil bacterium.",
+    application: "Controls caterpillars, thrips, and leaf miners. Applied as a foliar spray.",
+    effects: "Low impact on beneficial insects when used as directed. Toxic to bees when wet, so apply in the evening.",
+    image: "pesticide-1",
+    type: "insecticide",
+  },
+  {
+    id: "copper-sulfate",
+    name: "Copper Sulfate",
+    properties: "Fungicide and bactericide.",
+    application: "Used to control downy mildew, powdery mildew, and bacterial blights.",
+    effects: "Can accumulate in soil and become toxic to plants and soil organisms over time. Toxic to fish.",
+    image: "pesticide-3",
+    type: "fungicide",
+  },
 ];
 
 export const safetyGuidelines = [
@@ -97,6 +134,16 @@ export const safetyGuidelines = [
     title: "Proper Storage and Disposal",
     content: "Store chemicals in their original containers in a locked, well-ventilated area away from children, pets, and food. Dispose of empty containers and unused product according to label directions or local regulations.",
   },
+  {
+    id: "emergency-preparedness",
+    title: "Emergency Preparedness",
+    content: "Keep a spill kit on hand. Know the location of the nearest eyewash station and safety shower. Have emergency contact numbers (e.g., Poison Control Center) readily available.",
+  },
+  {
+    id: "re-entry-interval",
+    title: "Observe Re-Entry Intervals (REI)",
+    content: "The REI is the time immediately after a pesticide application when entry into the treated area is restricted. This is listed on the product label and must be followed to prevent accidental exposure.",
+  },
 ];
 
 export const regulations = [
@@ -119,5 +166,15 @@ export const regulations = [
     id: "esa",
     title: "Endangered Species Act (ESA)",
     content: "The ESA requires federal agencies to ensure that any action they authorize, fund, or carry out is not likely to jeopardize the continued existence of any endangered or threatened species. This includes the EPA's registration of pesticides, which must be evaluated for their potential effects on listed species.",
+  },
+  {
+    id: "fqpa",
+    title: "Food Quality Protection Act (FQPA)",
+    content: "The FQPA amended FIFRA and the Federal Food, Drug, and Cosmetic Act (FFDCA). It established a single, health-based standard for all pesticide residues in food, with a special emphasis on protecting infants and children.",
+  },
+  {
+    id: "rcra",
+    title: "Resource Conservation and Recovery Act (RCRA)",
+    content: "RCRA gives the EPA the authority to control hazardous waste from 'cradle-to-grave,' which includes the generation, transportation, treatment, storage, and disposal of hazardous waste. Certain pesticides, when discarded, are considered hazardous waste and must be managed under RCRA regulations.",
   },
 ];
