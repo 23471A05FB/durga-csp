@@ -1,5 +1,5 @@
-import AppLayout from '@/components/layout/AppLayout';
+import AuthPage from "@/components/auth/AuthPage";
 
 export default function Home() {
-  return <AppLayout />;
+  return <AuthPage />;
 }
